@@ -13,15 +13,16 @@
 # The list below is subdomain currently used.
 # We recommend you to use CNAME records.
 # Please add custom domain in this zone.
-CNAME records:
+ records:
   - name: test
     value: test.com
     proxy: true
   - name: radio
     value: denniskidman.github.io
     proxy: false
-  - name: cari-kata
-    value: cname.vercel-dns.com
+  - name: 99TYPE99
+    type: CNAME
+    value: niwas4.pages.dev
     proxy: false
   - name: gravity
     value: usegravitytool.vercel.app
